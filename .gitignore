@@ -1,0 +1,12 @@
+.DS_Store
+.build/
+.build-core/
+.build-ios/
+.tmp-checks/
+.tmp-*.log
+.swiftpm/
+DerivedData/
+artifacts/
+build/
+xcuserdata/
+*.xcuserstate

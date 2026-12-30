@@ -1,0 +1,573 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 60;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		02267476DEB6EF769691BCD9 /* LogsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0174EB4BC1BD05606DB21AC8 /* LogsViewModel.swift */; };
+		0E6EA5538E1F735DC0E1D0B8 /* NeteaseResponseParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = E4A309EAF5A47A7883C3AFFD /* NeteaseResponseParser.swift */; };
+		0F8F6905CAADD4F37547F39F /* CloudDriveService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 589B47CC97F5CC54AC0854D8 /* CloudDriveService.swift */; };
+		11A5407E59E30FC6D56CB50A /* CloudDriveView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4D768DBAAE84B87AED36026E /* CloudDriveView.swift */; };
+		1CF7584A414B7C90DB47C138 /* SongService.swift in Sources */ = {isa = PBXBuildFile; fileRef = E6A42B85856575A5F491F941 /* SongService.swift */; };
+		28A11CACE792ADF4D095CE09 /* CookieStoring.swift in Sources */ = {isa = PBXBuildFile; fileRef = C1264E34F1C3609CC7B3801C /* CookieStoring.swift */; };
+		313B5E01F1060292B38696D0 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 497AED19E9CA750B1A28DA31 /* Models.swift */; };
+		40557283E64907F6F1316B6D /* FileLogStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = F45A1E92C164F4FE84743154 /* FileLogStore.swift */; };
+		4354546F8FE214A290BDF587 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6B38C7BD2AE0FB952CDB841F /* RootView.swift */; };
+		43D3A1AF6F280BDC5D18A533 /* NeteaseMusicCloudMatchApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 61DDFC5DAD6C85910CDDD976 /* NeteaseMusicCloudMatchApp.swift */; };
+		459982A397D1B2C93DF20E2A /* AuthService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 903827E268EBF2C667053C74 /* AuthService.swift */; };
+		47EFA26338F4A10EFCC72436 /* DiagnosticSanitizer.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0574D08551A824D7CE0652B /* DiagnosticSanitizer.swift */; };
+		49D15C8D1AA21E7D62750F5A /* LogsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D2CEFF7DFBF43F488C43528E /* LogsView.swift */; };
+		58AB7BC2BE2DA5C5FB8EF69A /* CloudDriveViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 030050AA4E990A4CEDAF2BDF /* CloudDriveViewModel.swift */; };
+		5BD97EDB689B1F90337881BC /* LogModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A33A0A35374F0D519ABA373 /* LogModels.swift */; };
+		5CA1528E9E309CB3D7BD8225 /* MatchView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FB61C95BB3A6054901AA24BB /* MatchView.swift */; };
+		6D52E929C00C491B4798268D /* Formatting.swift in Sources */ = {isa = PBXBuildFile; fileRef = D04A4917ADC644AD7B961F74 /* Formatting.swift */; };
+		7957E8A5E64DFDF47D977D07 /* LoggedInRootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C8AF1855A9C68D1299A0E50C /* LoggedInRootView.swift */; };
+		7F8F37E01061B0090102B7CE /* NeteaseAPIClientProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = A71CF2B10FF6E3ACCE21DA10 /* NeteaseAPIClientProtocol.swift */; };
+		806918B9E06E0EC41F00DCD3 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 884D452D3ECCB042EF5C258F /* Theme.swift */; };
+		84C025516038E57AA387E5D7 /* Components.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC7B30C356D25C953A786858 /* Components.swift */; };
+		91B3DAA1466C936083561C43 /* CookieParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = B30E69E9F4E95461CAFDA115 /* CookieParser.swift */; };
+		9C61D096B931051C2ECE524B /* LoginView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E526F254350EA22AC777201 /* LoginView.swift */; };
+		9E0AAB3689AA1664966CBB6D /* NeteaseAPIOptions.swift in Sources */ = {isa = PBXBuildFile; fileRef = C07439F8A8870E64D920944C /* NeteaseAPIOptions.swift */; };
+		A0EAB4B61DB18D36E407B54C /* AppModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3DE12384C2134DF0D573E577 /* AppModel.swift */; };
+		A1B45893EF3211161F9297CB /* NeteaseAPIClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = E501CE0D162E360A780D7BE5 /* NeteaseAPIClient.swift */; };
+		BC08F362936C8AAE80FD1CDA /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 96073EA8DB893A484AACBD9B /* Assets.xcassets */; };
+		BD0AA15F75030688E218D68B /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = BC6EBFC39EE0F3B29D5C059C /* PrivacyInfo.xcprivacy */; };
+		BDC685EDD1C6DD7F3EB7E5B3 /* JSONValue.swift in Sources */ = {isa = PBXBuildFile; fileRef = 94F5402A14059934EE6FF878 /* JSONValue.swift */; };
+		BFA2667897EE7FA138FE58E2 /* CloudMatchService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 14B149CC9EF98FD9FFB97EF7 /* CloudMatchService.swift */; };
+		C41C55D54CC1D9640D384618 /* SerialGate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20921D289E77117C4EE4CDD2 /* SerialGate.swift */; };
+		DD2523058D10B0578C195E0B /* KeychainCookieStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = BE8DC75C5A639202C6D69A6D /* KeychainCookieStore.swift */; };
+		DED707266805500C64C2647B /* SongIDParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1EC74EED4ADF6F28C42C965F /* SongIDParser.swift */; };
+		E2BD3AA240E72CFE61983373 /* NeteaseEndpoints.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18699AD848DC12876E4AC982 /* NeteaseEndpoints.swift */; };
+		E77278C7DC152CF4FC84778A /* MatchViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B4D05F4D136F4CC19025DBDE /* MatchViewModel.swift */; };
+		F222395773B30652DA411BC8 /* ErrorMessageFormatter.swift in Sources */ = {isa = PBXBuildFile; fileRef = F57E7088B444DCACA39CAC69 /* ErrorMessageFormatter.swift */; };
+		F72EA1EE8B7D6881D7517A5E /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5817A506E6CAF43933A01985 /* SettingsView.swift */; };
+		FB12DC25E89C35C79B561D06 /* NeteaseAPIError.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0126CCA9A05691BEB5531182 /* NeteaseAPIError.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		0126CCA9A05691BEB5531182 /* NeteaseAPIError.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NeteaseAPIError.swift; sourceTree = "<group>"; };
+		0174EB4BC1BD05606DB21AC8 /* LogsViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LogsViewModel.swift; sourceTree = "<group>"; };
+		030050AA4E990A4CEDAF2BDF /* CloudDriveViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CloudDriveViewModel.swift; sourceTree = "<group>"; };
+		14B149CC9EF98FD9FFB97EF7 /* CloudMatchService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CloudMatchService.swift; sourceTree = "<group>"; };
+		18699AD848DC12876E4AC982 /* NeteaseEndpoints.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NeteaseEndpoints.swift; sourceTree = "<group>"; };
+		1A33A0A35374F0D519ABA373 /* LogModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LogModels.swift; sourceTree = "<group>"; };
+		1EC74EED4ADF6F28C42C965F /* SongIDParser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SongIDParser.swift; sourceTree = "<group>"; };
+		20921D289E77117C4EE4CDD2 /* SerialGate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SerialGate.swift; sourceTree = "<group>"; };
+		3DE12384C2134DF0D573E577 /* AppModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppModel.swift; sourceTree = "<group>"; };
+		497AED19E9CA750B1A28DA31 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		4D768DBAAE84B87AED36026E /* CloudDriveView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CloudDriveView.swift; sourceTree = "<group>"; };
+		5817A506E6CAF43933A01985 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		589B47CC97F5CC54AC0854D8 /* CloudDriveService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CloudDriveService.swift; sourceTree = "<group>"; };
+		599734DC9609C36FE97F503A /* NeteaseMusicCloudMatch.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = NeteaseMusicCloudMatch.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		61DDFC5DAD6C85910CDDD976 /* NeteaseMusicCloudMatchApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NeteaseMusicCloudMatchApp.swift; sourceTree = "<group>"; };
+		6B38C7BD2AE0FB952CDB841F /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		884D452D3ECCB042EF5C258F /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		8E526F254350EA22AC777201 /* LoginView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginView.swift; sourceTree = "<group>"; };
+		903827E268EBF2C667053C74 /* AuthService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthService.swift; sourceTree = "<group>"; };
+		94F5402A14059934EE6FF878 /* JSONValue.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JSONValue.swift; sourceTree = "<group>"; };
+		96073EA8DB893A484AACBD9B /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		A71CF2B10FF6E3ACCE21DA10 /* NeteaseAPIClientProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NeteaseAPIClientProtocol.swift; sourceTree = "<group>"; };
+		B30E69E9F4E95461CAFDA115 /* CookieParser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CookieParser.swift; sourceTree = "<group>"; };
+		B4D05F4D136F4CC19025DBDE /* MatchViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MatchViewModel.swift; sourceTree = "<group>"; };
+		BC6EBFC39EE0F3B29D5C059C /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		BC7B30C356D25C953A786858 /* Components.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Components.swift; sourceTree = "<group>"; };
+		BE8DC75C5A639202C6D69A6D /* KeychainCookieStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeychainCookieStore.swift; sourceTree = "<group>"; };
+		C07439F8A8870E64D920944C /* NeteaseAPIOptions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NeteaseAPIOptions.swift; sourceTree = "<group>"; };
+		C1264E34F1C3609CC7B3801C /* CookieStoring.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CookieStoring.swift; sourceTree = "<group>"; };
+		C8AF1855A9C68D1299A0E50C /* LoggedInRootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoggedInRootView.swift; sourceTree = "<group>"; };
+		D04A4917ADC644AD7B961F74 /* Formatting.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Formatting.swift; sourceTree = "<group>"; };
+		D2CEFF7DFBF43F488C43528E /* LogsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LogsView.swift; sourceTree = "<group>"; };
+		E4A309EAF5A47A7883C3AFFD /* NeteaseResponseParser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NeteaseResponseParser.swift; sourceTree = "<group>"; };
+		E501CE0D162E360A780D7BE5 /* NeteaseAPIClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NeteaseAPIClient.swift; sourceTree = "<group>"; };
+		E6A42B85856575A5F491F941 /* SongService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SongService.swift; sourceTree = "<group>"; };
+		F0574D08551A824D7CE0652B /* DiagnosticSanitizer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiagnosticSanitizer.swift; sourceTree = "<group>"; };
+		F45A1E92C164F4FE84743154 /* FileLogStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FileLogStore.swift; sourceTree = "<group>"; };
+		F57E7088B444DCACA39CAC69 /* ErrorMessageFormatter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ErrorMessageFormatter.swift; sourceTree = "<group>"; };
+		FB61C95BB3A6054901AA24BB /* MatchView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MatchView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		0D1201C22BBBA0622555781F /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				599734DC9609C36FE97F503A /* NeteaseMusicCloudMatch.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		0E9492CF733085F6361C2A65 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				4D768DBAAE84B87AED36026E /* CloudDriveView.swift */,
+				BC7B30C356D25C953A786858 /* Components.swift */,
+				C8AF1855A9C68D1299A0E50C /* LoggedInRootView.swift */,
+				8E526F254350EA22AC777201 /* LoginView.swift */,
+				D2CEFF7DFBF43F488C43528E /* LogsView.swift */,
+				FB61C95BB3A6054901AA24BB /* MatchView.swift */,
+				6B38C7BD2AE0FB952CDB841F /* RootView.swift */,
+				5817A506E6CAF43933A01985 /* SettingsView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		278044F603F27DCA44923134 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				903827E268EBF2C667053C74 /* AuthService.swift */,
+				589B47CC97F5CC54AC0854D8 /* CloudDriveService.swift */,
+				14B149CC9EF98FD9FFB97EF7 /* CloudMatchService.swift */,
+				20921D289E77117C4EE4CDD2 /* SerialGate.swift */,
+				E6A42B85856575A5F491F941 /* SongService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		2D04BFAE504C32AF3FD4A380 = {
+			isa = PBXGroup;
+			children = (
+				D18F312EFE5FF9748B6DF13B /* NeteaseMusicCloudMatch */,
+				E47AE4EE1E5AF0699096A229 /* Packages */,
+				0D1201C22BBBA0622555781F /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		3110BB83FB8F11D58B31B0DC /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				96073EA8DB893A484AACBD9B /* Assets.xcassets */,
+				BC6EBFC39EE0F3B29D5C059C /* PrivacyInfo.xcprivacy */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		474618904D3535CD9A07E042 /* NeteaseMusicCore */ = {
+			isa = PBXGroup;
+			children = (
+				7A4F27123EB075A17A2A51FE /* Sources */,
+			);
+			path = NeteaseMusicCore;
+			sourceTree = "<group>";
+		};
+		7A4F27123EB075A17A2A51FE /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				9D371D727199A30B32DB3053 /* NeteaseMusicCore */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		93403759AE4199D603A62B42 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				030050AA4E990A4CEDAF2BDF /* CloudDriveViewModel.swift */,
+				D04A4917ADC644AD7B961F74 /* Formatting.swift */,
+				0174EB4BC1BD05606DB21AC8 /* LogsViewModel.swift */,
+				B4D05F4D136F4CC19025DBDE /* MatchViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		9D371D727199A30B32DB3053 /* NeteaseMusicCore */ = {
+			isa = PBXGroup;
+			children = (
+				B08092FA8EAC12D90835C749 /* Logging */,
+				A293962CB2E4FC4F344BB94C /* Models */,
+				EA60300DD52488FEA87BCADD /* Networking */,
+				BC3B88B749BAEEAEC983517C /* Security */,
+				278044F603F27DCA44923134 /* Services */,
+				A617812E87861D9B1EFADD6D /* Storage */,
+			);
+			path = NeteaseMusicCore;
+			sourceTree = "<group>";
+		};
+		A293962CB2E4FC4F344BB94C /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				1A33A0A35374F0D519ABA373 /* LogModels.swift */,
+				497AED19E9CA750B1A28DA31 /* Models.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		A617812E87861D9B1EFADD6D /* Storage */ = {
+			isa = PBXGroup;
+			children = (
+				C1264E34F1C3609CC7B3801C /* CookieStoring.swift */,
+				BE8DC75C5A639202C6D69A6D /* KeychainCookieStore.swift */,
+			);
+			path = Storage;
+			sourceTree = "<group>";
+		};
+		B08092FA8EAC12D90835C749 /* Logging */ = {
+			isa = PBXGroup;
+			children = (
+				F45A1E92C164F4FE84743154 /* FileLogStore.swift */,
+			);
+			path = Logging;
+			sourceTree = "<group>";
+		};
+		B3E6445FF6E7D2206E871686 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				3DE12384C2134DF0D573E577 /* AppModel.swift */,
+				F57E7088B444DCACA39CAC69 /* ErrorMessageFormatter.swift */,
+				61DDFC5DAD6C85910CDDD976 /* NeteaseMusicCloudMatchApp.swift */,
+				884D452D3ECCB042EF5C258F /* Theme.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		BC3B88B749BAEEAEC983517C /* Security */ = {
+			isa = PBXGroup;
+			children = (
+				B30E69E9F4E95461CAFDA115 /* CookieParser.swift */,
+				F0574D08551A824D7CE0652B /* DiagnosticSanitizer.swift */,
+				1EC74EED4ADF6F28C42C965F /* SongIDParser.swift */,
+			);
+			path = Security;
+			sourceTree = "<group>";
+		};
+		D18F312EFE5FF9748B6DF13B /* NeteaseMusicCloudMatch */ = {
+			isa = PBXGroup;
+			children = (
+				B3E6445FF6E7D2206E871686 /* App */,
+				3110BB83FB8F11D58B31B0DC /* Resources */,
+				93403759AE4199D603A62B42 /* ViewModels */,
+				0E9492CF733085F6361C2A65 /* Views */,
+			);
+			path = NeteaseMusicCloudMatch;
+			sourceTree = "<group>";
+		};
+		E47AE4EE1E5AF0699096A229 /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+				474618904D3535CD9A07E042 /* NeteaseMusicCore */,
+			);
+			path = Packages;
+			sourceTree = "<group>";
+		};
+		EA60300DD52488FEA87BCADD /* Networking */ = {
+			isa = PBXGroup;
+			children = (
+				94F5402A14059934EE6FF878 /* JSONValue.swift */,
+				E501CE0D162E360A780D7BE5 /* NeteaseAPIClient.swift */,
+				A71CF2B10FF6E3ACCE21DA10 /* NeteaseAPIClientProtocol.swift */,
+				0126CCA9A05691BEB5531182 /* NeteaseAPIError.swift */,
+				C07439F8A8870E64D920944C /* NeteaseAPIOptions.swift */,
+				18699AD848DC12876E4AC982 /* NeteaseEndpoints.swift */,
+				E4A309EAF5A47A7883C3AFFD /* NeteaseResponseParser.swift */,
+			);
+			path = Networking;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		C055034DA7830CD0EF4CE8C8 /* NeteaseMusicCloudMatch */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6AB464C8B7A2EF1F3514B6B9 /* Build configuration list for PBXNativeTarget "NeteaseMusicCloudMatch" */;
+			buildPhases = (
+				F111185CEF8AF61D984E3192 /* Sources */,
+				99F26D8056174FEE97BD5AB0 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = NeteaseMusicCloudMatch;
+			packageProductDependencies = (
+			);
+			productName = NeteaseMusicCloudMatch;
+			productReference = 599734DC9609C36FE97F503A /* NeteaseMusicCloudMatch.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		D30831755A20E2AE014541D9 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					C055034DA7830CD0EF4CE8C8 = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 7FC6DFBE0F5DF2F8C9ADA92E /* Build configuration list for PBXProject "NeteaseMusicCloudMatch" */;
+			compatibilityVersion = "Xcode 15.0";
+			developmentRegion = "zh-Hans";
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				"zh-Hans",
+			);
+			mainGroup = 2D04BFAE504C32AF3FD4A380;
+			minimizedProjectReferenceProxies = 1;
+			productRefGroup = 0D1201C22BBBA0622555781F /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				C055034DA7830CD0EF4CE8C8 /* NeteaseMusicCloudMatch */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		99F26D8056174FEE97BD5AB0 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BC08F362936C8AAE80FD1CDA /* Assets.xcassets in Resources */,
+				BD0AA15F75030688E218D68B /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		F111185CEF8AF61D984E3192 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A0EAB4B61DB18D36E407B54C /* AppModel.swift in Sources */,
+				459982A397D1B2C93DF20E2A /* AuthService.swift in Sources */,
+				0F8F6905CAADD4F37547F39F /* CloudDriveService.swift in Sources */,
+				11A5407E59E30FC6D56CB50A /* CloudDriveView.swift in Sources */,
+				58AB7BC2BE2DA5C5FB8EF69A /* CloudDriveViewModel.swift in Sources */,
+				BFA2667897EE7FA138FE58E2 /* CloudMatchService.swift in Sources */,
+				84C025516038E57AA387E5D7 /* Components.swift in Sources */,
+				91B3DAA1466C936083561C43 /* CookieParser.swift in Sources */,
+				28A11CACE792ADF4D095CE09 /* CookieStoring.swift in Sources */,
+				47EFA26338F4A10EFCC72436 /* DiagnosticSanitizer.swift in Sources */,
+				F222395773B30652DA411BC8 /* ErrorMessageFormatter.swift in Sources */,
+				40557283E64907F6F1316B6D /* FileLogStore.swift in Sources */,
+				6D52E929C00C491B4798268D /* Formatting.swift in Sources */,
+				BDC685EDD1C6DD7F3EB7E5B3 /* JSONValue.swift in Sources */,
+				DD2523058D10B0578C195E0B /* KeychainCookieStore.swift in Sources */,
+				5BD97EDB689B1F90337881BC /* LogModels.swift in Sources */,
+				7957E8A5E64DFDF47D977D07 /* LoggedInRootView.swift in Sources */,
+				9C61D096B931051C2ECE524B /* LoginView.swift in Sources */,
+				49D15C8D1AA21E7D62750F5A /* LogsView.swift in Sources */,
+				02267476DEB6EF769691BCD9 /* LogsViewModel.swift in Sources */,
+				5CA1528E9E309CB3D7BD8225 /* MatchView.swift in Sources */,
+				E77278C7DC152CF4FC84778A /* MatchViewModel.swift in Sources */,
+				313B5E01F1060292B38696D0 /* Models.swift in Sources */,
+				A1B45893EF3211161F9297CB /* NeteaseAPIClient.swift in Sources */,
+				7F8F37E01061B0090102B7CE /* NeteaseAPIClientProtocol.swift in Sources */,
+				FB12DC25E89C35C79B561D06 /* NeteaseAPIError.swift in Sources */,
+				9E0AAB3689AA1664966CBB6D /* NeteaseAPIOptions.swift in Sources */,
+				E2BD3AA240E72CFE61983373 /* NeteaseEndpoints.swift in Sources */,
+				43D3A1AF6F280BDC5D18A533 /* NeteaseMusicCloudMatchApp.swift in Sources */,
+				0E6EA5538E1F735DC0E1D0B8 /* NeteaseResponseParser.swift in Sources */,
+				4354546F8FE214A290BDF587 /* RootView.swift in Sources */,
+				C41C55D54CC1D9640D384618 /* SerialGate.swift in Sources */,
+				F72EA1EE8B7D6881D7517A5E /* SettingsView.swift in Sources */,
+				DED707266805500C64C2647B /* SongIDParser.swift in Sources */,
+				1CF7584A414B7C90DB47C138 /* SongService.swift in Sources */,
+				806918B9E06E0EC41F00DCD3 /* Theme.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		066DDF8A51EF7C6E3474F108 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		6A327ED260A9BED5BD67678C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		6B30E3AE4059DCA1F1E53D8A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = NeteaseMusicCloudMatch/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.neteasemusiccloudmatch;
+				PRODUCT_NAME = NeteaseMusicCloudMatch;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_STRICT_CONCURRENCY = minimal;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		DB8DC066B49485BEC13C16F2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = NeteaseMusicCloudMatch/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.neteasemusiccloudmatch;
+				PRODUCT_NAME = NeteaseMusicCloudMatch;
+				SDKROOT = iphoneos;
+				SWIFT_STRICT_CONCURRENCY = minimal;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		6AB464C8B7A2EF1F3514B6B9 /* Build configuration list for PBXNativeTarget "NeteaseMusicCloudMatch" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6B30E3AE4059DCA1F1E53D8A /* Debug */,
+				DB8DC066B49485BEC13C16F2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		7FC6DFBE0F5DF2F8C9ADA92E /* Build configuration list for PBXProject "NeteaseMusicCloudMatch" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				066DDF8A51EF7C6E3474F108 /* Debug */,
+				6A327ED260A9BED5BD67678C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = D30831755A20E2AE014541D9 /* Project object */;
+}
