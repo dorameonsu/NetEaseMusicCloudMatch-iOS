@@ -6,11 +6,12 @@
 
 它不是音乐下载器，不下载歌曲，不破解 VIP，也不绕过付费或版权限制。应用只调用网易云音乐网页使用过的私有接口；这些接口没有稳定性承诺，未来可能变化。
 
-> **重要**：本仓库包含完整源码和构建配置，但**不包含预编译 IPA、签名证书、描述文件或任何真实 Cookie**。要生成 IPA 需要完整 Xcode；要安装到真机还需要你自己的 Apple 账号签名。
+> **重要**：本仓库包含完整源码、构建配置和 GitHub Releases 中的**未签名 IPA**，但**不包含签名证书、描述文件或任何真实 Cookie**。Release 中的 IPA 未签名，不能直接安装，需要你自己的 Apple 账号重签。
 
 ## 项目状态
 
 - 移植基线：[`Reference/UPSTREAM.txt`](Reference/UPSTREAM.txt) 记录了 Windows 上游仓库与提交。
+- 未签名 IPA 下载：[GitHub Releases](https://github.com/dorameonsu/NetEaseMusicCloudMatch-iOS/releases/latest)（包含 IPA 与 SHA-256 校验文件）。
 - iOS 技术栈：Swift 5、SwiftUI、Combine、URLSession、Security（Keychain），最低支持 iOS 16。
 - 无第三方运行时依赖，不包含分析 SDK、广告 SDK 或第三方 API Server。
 - iOS 版是独立原生实现，不由上游作者官方发布。
